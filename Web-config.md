@@ -1,4 +1,4 @@
-## STATION
+# STATION
 # DATA
 # SERVER
 # APRS
