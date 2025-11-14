@@ -22,10 +22,11 @@
 - **Pub topic:**
 - **Sub topic:**
 ## SYSLOG
-- **Server:**
-- **Port:**
+All activity and operations on the station are logged to the Syslog server. It can be used similarly to debug mode, but with the difference that you don’t need to physically connect the station to a computer.
+- **Server:** Syslog server address.
+- **Port:** Syslog server port, typically 514.
 ## INTERVAL
 - **Reboot:** The scheduled restart interval, which can be set to 6, 12, 24, or 48 hours. It is mainly useful to prevent freezing or other anomalies and to ensure reliable operation of the station.
 - **Server, APRS, MQTT:** Intervals for sending data to the database servers, APRS, and the MQTT server.
 ## DEBUG
-- Debug mode that prints logs to the serial interface, used for debugging and better error detection on the station. For debugging, simply connect a USB cable to the station and view the data in a program like the Arduino IDE, or you can use my online serial monitor at [serial.ok1kky.cz](https://serial.ok1kky.cz). The baud rate needs to be set to **115200**.
+Debug mode that prints logs to the serial interface, used for debugging and better error detection on the station. For debugging, simply connect a USB cable to the station and view the data in a program like the Arduino IDE, or you can use my online serial monitor at [serial.ok1kky.cz](https://serial.ok1kky.cz). The baud rate needs to be set to **115200**.
