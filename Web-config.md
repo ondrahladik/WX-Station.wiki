@@ -9,9 +9,9 @@
 - **Server _i_:** 
 - **Server 1, Server 2, Server 3:**
 ## APRS
-- **Host:**
-- **Port:**
-- **Call:**
+- **Host:** Regional rotate APRS server. You can find the address for your region at [aprs2.net](https://www.aprs2.net).
+- **Port:** Port for the APRS server, typically 14580.
+- **Call:** Your callsign along with the SSID number. For WX stations, SSID -13 is recommended, for example OK1KKY-13.
 - **Pass:**
 - **Lat:**
 - **Lon:**
