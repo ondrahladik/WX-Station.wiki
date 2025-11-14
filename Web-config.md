@@ -11,3 +11,4 @@
 ## SYSLOG
 ## INTERVAL
 ## DEBUG
+- Debug mode that prints logs to the serial interface, used for debugging and better error detection on the station. For debugging, simply connect a USB cable to the station and view the data in a program like the Arduino IDE, or you can use my online serial monitor at [serial.ok1kky.cz](https://serial.ok1kky.cz). The baud rate needs to be set to **115200**.
