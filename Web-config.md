@@ -9,8 +9,21 @@
 - **Server _i_:** 
 - **Server 1, Server 2, Server 3:**
 ## APRS
+- **Host:**
+- **Port:**
+- **Call:**
+- **Pass:**
+- **Lat:**
+- **Lon:**
+- **Comment:**
 ## MQTT
+- **Server:**
+- **Port:**
+- **Pub topic:**
+- **Sub topic:**
 ## SYSLOG
+- **Server:**
+- **Port:**
 ## INTERVAL
 - **Reboot:** The scheduled restart interval, which can be set to 6, 12, 24, or 48 hours. It is mainly useful to prevent freezing or other anomalies and to ensure reliable operation of the station.
 - **Server, APRS, MQTT:** Intervals for sending data to the database servers, APRS, and the MQTT server.
