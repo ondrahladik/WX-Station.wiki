@@ -18,9 +18,9 @@ Sending data to the APRS.is network. Only temperature, humidity, and pressure ar
 - **Lon:**
 - **Comment:**
 ## MQTT
-- **Server:**
-- **Port:**
-- **Pub topic:**
+- **Server:** MQTT server address.
+- **Port:** Port for the MQTT server, typically 1883.
+- **Pub topic:** Topic for sending data in JSON format.
 - **Sub topic:**
 ## SYSLOG
 All activity and operations on the station are logged to the Syslog server. It can be used similarly to debug mode, but with the difference that you don’t need to physically connect the station to a computer.
