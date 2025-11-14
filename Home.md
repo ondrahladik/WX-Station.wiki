@@ -1,10 +1,7 @@
 Welcome to the WX-Station wiki!
 
-1. STATION
-2. DATA
-3. SERVER
-4. APRS
-5. MQTT
-6. SYSLOG
-7. INTERVAL
-8. DEBUG
+### Commands for MQTT
+- `reboot` The WX station restarts.
+- `start-ap` WiFi Manager is activated to change the SSID and password for the Wi-Fi connection. (The configuration web is not available while the WiFi Manager is running.)
+- `info`
+- `update()`
