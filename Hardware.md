@@ -1,1 +1,1 @@
-The installation page is being prepared.
+The hardware page is being prepared.
