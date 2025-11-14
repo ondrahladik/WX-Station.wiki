@@ -6,9 +6,13 @@
 - **Offset:** Used for correcting temperature, humidity, and pressure. Both positive and negative values are allowed.
 - **RSSI:** Just like with the other values, this is used to set the name of the signal strength for sending data to the database and MQTT.
 ## SERVER
+- **Server _i_:** 
+- **Server 1, Server 2, Server 3:**
 ## APRS
 ## MQTT
 ## SYSLOG
 ## INTERVAL
+- **Reboot:** The scheduled restart interval, which can be set to 6, 12, 24, or 48 hours. It is mainly useful to prevent freezing or other anomalies and to ensure reliable operation of the station.
+- **Server, APRS, MQTT:** Intervals for sending data to the database servers, APRS, and the MQTT server.
 ## DEBUG
 - Debug mode that prints logs to the serial interface, used for debugging and better error detection on the station. For debugging, simply connect a USB cable to the station and view the data in a program like the Arduino IDE, or you can use my online serial monitor at [serial.ok1kky.cz](https://serial.ok1kky.cz). The baud rate needs to be set to **115200**.
