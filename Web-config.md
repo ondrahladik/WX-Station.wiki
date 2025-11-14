@@ -9,10 +9,11 @@
 - **Server _i_:** 
 - **Server 1, Server 2, Server 3:**
 ## APRS
+Sending data to the APRS.is network. Only temperature, humidity, and pressure are sent to APRS.
 - **Host:** Regional rotate APRS server. You can find the address for your region at [aprs2.net](https://www.aprs2.net).
 - **Port:** Port for the APRS server, typically 14580.
 - **Call:** Your callsign along with the SSID number. For WX stations, SSID -13 is recommended, for example OK1KKY-13.
-- **Pass:**
+- **Pass:** Passcode for your APRS callsign. You can generate a passcode at [ok1kky.cz/aprs-generator](https://www.ok1kky.cz/aprs-generator).
 - **Lat:**
 - **Lon:**
 - **Comment:**
