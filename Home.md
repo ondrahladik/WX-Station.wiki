@@ -1,1 +1,10 @@
 Welcome to the WX-Station wiki!
+
+1. STATION
+2. DATA
+3. SERVER
+4. APRS
+5. MQTT
+6. SYSLOG
+7. INTERVAL
+8. DEBUG
