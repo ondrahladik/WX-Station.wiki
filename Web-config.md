@@ -3,9 +3,9 @@
   - **Download:**
   - **Restore:**
 - **Device:**
-  - **WiFi Manager:**
-  - **Factory reset:**
-  - **Reboot:**
+  - **WiFi Manager:** WiFi Manager is activated to change the SSID and password for the Wi-Fi connection. (The configuration web is not available while the WiFi Manager is running.)
+  - **Factory reset:** Factory settings will be restored.
+  - **Reboot:** The WX station restarts.
 - **config.json:** Opens the config.json file in a new window.
 - **Save:** Saves all configuration; after saving, the station should not need to be restarted.
 ## STATION
