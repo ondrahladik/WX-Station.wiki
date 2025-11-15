@@ -1,3 +1,4 @@
+The web configuration is divided into several sections for configuring individual functions. Each function can be fully configured and, of course, also deactivated. Instructions on how to set up these functions are described below.
 ## MENU
 - **Backup:**
   - **Download:** Downloads the configuration JSON file for backing up the configuration.
