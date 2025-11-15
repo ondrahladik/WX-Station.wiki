@@ -18,7 +18,10 @@
 ## SERVER
 The program can send data via HTTP GET to up to three different servers and one info server.
 - **Server _i_:** Sending info values to the server, performed at station startup or on request via the MQTT command `info`. The station name from the second field, program version, local IP address, and public IP address are sent.
-- **Server 1, Server 2, Server 3:** Address for sending data to the server. The second field is optional and is used to identify the station, useful if the user has multiple stations; it is sent in the `station` parameter.
+- **Server 1, Server 2, Server 3:** Address for sending data to the server. The second field is optional and is used to identify the station, useful if the user has multiple stations; it is sent in the `station` parameter.   
+
+All server addresses must start with http:// or https://, and if no file path is needed, they must end with a slash /. Example: http://example.com/wx.php
+ or http://example.com/.
 ## APRS
 Sending data to the APRS.is network. Only temperature, humidity, and pressure are sent to APRS.
 - **Host:** Regional rotate APRS server. You can find the address for your region at [aprs2.net](https://www.aprs2.net).
