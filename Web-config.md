@@ -19,9 +19,9 @@ Sending data to the APRS.is network. Only temperature, humidity, and pressure ar
 - **Port:** Port for the APRS server, typically 14580.
 - **Call:** Your callsign along with the SSID number. For WX stations, SSID -13 is recommended, for example OK1KKY-13.
 - **Pass:** Passcode for your APRS callsign. You can generate a passcode at [ok1kky.cz/aprs-generator](https://www.ok1kky.cz/aprs-generator).
-- **Lat:**
-- **Lon:**
-- **Comment:**
+- **Lat:** Latitude for APRS. Enter it in this format: 5005.79N (this is the same as 50°05.79'N, that is, degrees and minutes).
+- **Lon:** Longitude for APRS. Enter it in this format: 01551.39E (this is the same as 15°51.39'E, that is, degrees and minutes).
+- **Comment:** Any comment for your APRS station.
 ## MQTT
 Sending all data to the MQTT server in JSON format. Ideal for real-time data processing, for example, for display on an external screen or other hardware.
 - **Server:** MQTT server address.
