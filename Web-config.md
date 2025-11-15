@@ -1,7 +1,7 @@
 ## MENU
 - **Backup:**
-  - **Download:**
-  - **Restore:**
+  - **Download:** Downloads the configuration JSON file for backing up the configuration.
+  - **Restore:** Used to upload a JSON file and restore the configuration.
 - **Device:**
   - **WiFi Manager:** WiFi Manager is activated to change the SSID and password for the Wi-Fi connection. (The configuration web is not available while the WiFi Manager is running.)
   - **Factory reset:** Factory settings will be restored.
