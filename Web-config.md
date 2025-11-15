@@ -1,6 +1,11 @@
 ## MENU
 - **Backup:**
+> - **Download:**
+> - **Restore:**
 - **Device:**
+> - **WiFi Manager:**
+> - **Factory reset:**
+> - **Reboot:**
 - **config.json:** Opens the config.json file in a new window.
 - **Save:** Saves all configuration; after saving, the station should not need to be restarted.
 ## STATION
