@@ -6,8 +6,8 @@ This project is primarily created and developed for the standard ESP32. Many suc
 The BME280 measures temperature, humidity, and pressure, which are essential for the station’s operation and **cannot be disabled**.  
 
 I2C wiring:  
-- SCL - GPIO 22
 - SDA - GPIO 21
+- SCL - GPIO 22
 
 
 ### BH1750 _(comming soon)_
