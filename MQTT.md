@@ -4,6 +4,7 @@ Data are sent to MQTT in the topic set in the web configuration in JSON format, 
   "temperature": 11.13,
   "humidity": 41.63,
   "pressure": 1023.17,
+  "light": 320.35,
   "rssi": -68
 }
 ```
