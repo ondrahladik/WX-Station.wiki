@@ -9,6 +9,11 @@ I2C wiring:
 - SDA - GPIO 21
 - SCL - GPIO 22
 
+### BH1750
+The BH1750 measures illuminance in lux (lx), which is converted to W/m² in the firmware. The sensor **can be deactivated**.
 
-### BH1750 _(comming soon)_
+I2C wiring:  
+- SDA - GPIO 21
+- SCL - GPIO 22
+
 ### MS-WH-SP-RG _(comming soon)_
