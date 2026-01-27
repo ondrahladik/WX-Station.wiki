@@ -13,9 +13,12 @@ The web configuration is divided into several sections for configuring individua
 - **Name:** The station name used only for identification for the Syslog and MQTT PUB/SUB client, especially useful for users with multiple stations.
 - **ASL:** This is the station’s elevation in meters, which is used to correctly convert atmospheric pressure to sea level.
 ## DATA
-- **Temp, Humi, Press:** This is the name for temperature, humidity, and pressure that is used when sending HTTP GET parameters to the database, as well as when sending data to the MQTT server as a JSON key.
+- **Temp, Humi, Press:** This is the name for temperature, humidity, and pressure that is used when sending HTTP GET parameters, as well as when sending data to the MQTT server as a JSON key.
 - **Offset:** Used for correcting temperature, humidity, and pressure. Both positive and negative values are allowed.
-- **RSSI:** Just like with the other values, this is used to set the name of the signal strength for sending data to the database and MQTT.
+- **Light: 🔹** This is the name for light sensor that is used when sending HTTP GET parameters, as well as when sending data to the MQTT server as a JSON key. 
+- **RSSI:** Just like with the other values, this is used to set the name of the signal strength for sending data to the database and MQTT.  
+
+🔹 This item can be deactivated using the switch next to the name. 
 ## SERVER
 The program can send data via HTTP GET to up to three different servers and one info server.
 - **Server _i_:** Sending info values to the server, performed at station startup or on request via the MQTT command `info`. The station name from the second field, program version, local IP address, and public IP address are sent.
