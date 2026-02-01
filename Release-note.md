@@ -1,3 +1,3 @@
-- v1.0.2
+- 01.02.2026: v1.0.2 - Added get() command for MQTT control.
 - v1.0.1
 - v1.0.0
