@@ -39,7 +39,8 @@ Sending data to the APRS.is network. Only temperature, humidity, and pressure ar
 Sending all data to the MQTT server in JSON format. Ideal for real-time data processing, for example, for display on an external screen or other hardware.
 - **Server:** MQTT server address.
 - **Port:** Port for the MQTT server, typically 1883.
-- **Pub topic:** Topic for sending data in JSON format.
+- **Pub topic 1:** Topic for sending data in JSON format.
+- **Pub topic 2:** Topic where the value in the configuration that you request via the MQTT get() command will be sent.
 - **Sub topic:** Topic on which the station listens for receiving simple commands in plain text. It is possible to set two topics, especially useful for users with multiple stations: one unique topic for controlling a single station and another for controlling multiple or all of their stations.
 ## SYSLOG
 All activity and operations on the station are logged to the Syslog server. It can be used similarly to debug mode, but with the difference that you don’t need to physically connect the station to a computer.
