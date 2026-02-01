@@ -1,3 +1,3 @@
 - **01.02.2026:** v1.0.2 - Added get() command for MQTT control.
-- **00.00.0000:** v1.0.1 - Added support for the BH1750 light sensor.
+- **26.01.2026:** v1.0.1 - Added support for the BH1750 light sensor.
 - **03.10.2025:** v1.0.0 - Initial official release of the WX-Station firmware for ESP32.
