@@ -12,3 +12,9 @@ This project is primarily created and developed for the standard ESP32. Many suc
 I²C wiring:  
 - SDA - GPIO 21
 - SCL - GPIO 22
+
+## Other
+
+| Name            | Description                                                                    | Disable | GPIO      | Notes          |
+|-----------------|--------------------------------------------------------------------------------|---------|-----------|----------------|
+| **LED diode**   | It is used for the heartbeat function.                                         | Yes     | 2         | Optional       |
