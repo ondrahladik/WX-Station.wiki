@@ -50,6 +50,7 @@ All activity and operations on the station are logged to the Syslog server. It c
 - **Reboot:** The scheduled restart interval, which can be set to 6, 12, 24, or 48 hours. It is mainly useful to prevent freezing or other anomalies and to ensure reliable operation of the station.
 - **Server, APRS, MQTT:** Intervals for sending data to the database servers, APRS, and the MQTT server.
 ## HEARTBEAT
-The heartbeat LED flashes to indicate the station's current activity. It is an optional yet useful addition to your station. You can read more about how the heartbeat function works on the [Heartbeat](https://github.com/ondrahladik/WX-Station/wiki/Heartbeat) page.
+The heartbeat LED flashes to indicate the station's current activity. It is an optional yet useful addition to your station. You can read more about how this feature works on the [Heartbeat](https://github.com/ondrahladik/WX-Station/wiki/Heartbeat) page.
+
 ## DEBUG
 Debug mode that prints logs to the serial interface, used for debugging and better error detection on the station. For debugging, simply connect a USB cable to the station and view the data in a program like the Arduino IDE, or you can use my online serial monitor at [serial.ok1kky.cz](https://serial.ok1kky.cz). The baud rate needs to be set to **115200**.
