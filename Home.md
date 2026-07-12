@@ -1,6 +1,6 @@
 Welcome to the WX-Station wiki!
 
-🇨🇿 V současné době dokumentace přesouvána přímo do složky `docs` v projektu. Některé stránky byly jíž přesunuty:  
+🇨🇿 V současné době je dokumentace přesouvána přímo do složky `docs` v projektu. Některé stránky byly jíž přesunuty:  
 
 - [Heartbeat](https://github.com/ondrahladik/WX-Station/blob/main/docs/cz/heartbeat.md)
 - [Nahrání firmware](https://github.com/ondrahladik/WX-Station/blob/main/docs/cz/installation.md)
