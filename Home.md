@@ -1,3 +1,11 @@
 Welcome to the WX-Station wiki!
 
-> ⚠️ Attention! The wiki page is still under preparation, so information about the WX station may not be complete.
+🇨🇿 V současné době dokumentace přesouvána přímo do složky `docs` v projektu. Některé stránky byly jíž přesunuty:  
+
+- [Heartbeat](https://github.com/ondrahladik/WX-Station/blob/main/docs/cz/heartbeat.md)
+- [Nahrání firmware](https://github.com/ondrahladik/WX-Station/blob/main/docs/cz/installation.md)
+
+🇪🇳 The documentation is currently being moved directly to the `docs` folder in the project. Some pages have already been moved:
+
+- [Heartbeat](https://github.com/ondrahladik/WX-Station/blob/main/docs/en/heartbeat.md)
+- [Firmware Upload](https://github.com/ondrahladik/WX-Station/blob/main/docs/en/installation.md)
