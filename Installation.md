@@ -1,2 +1,2 @@
-🇨🇿 Tato stránka byla jíž přesunuta do nové dokumentace.  
-🇬🇧 This page has already been moved to the new documentation.
+🇨🇿 Tato stránka byla jíž přesunuta do [nové dokumentace](https://github.com/ondrahladik/WX-Station/blob/main/docs/cz/installation.md).  
+🇪🇳 This page has already been moved to the [new documentation](https://github.com/ondrahladik/WX-Station/blob/main/docs/en/installation.md).
